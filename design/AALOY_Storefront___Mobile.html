@@ -1,0 +1,540 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AALOY Mobile — Modern Home &amp; Lifestyle Store</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cb3d23620106be6c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#5E1E24',
+        'success': '#1B4F3E',
+        'light-primary': '#420811',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5E1E24',
+        'light-on-primary-container': '#FFEDEC',
+        'light-secondary': '#7B5455',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFCBCB',
+        'light-on-secondary-container': '#2F1315',
+        'light-tertiary': '#002419',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B8EED7',
+        'light-on-tertiary-container': '#002117',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#211A1A',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#E5D7D6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0F0',
+        'light-surface-container': '#FAEAEA',
+        'light-surface-container-high': '#F4E5E4',
+        'light-surface-container-highest': '#EEDFDF',
+        'light-on-surface': '#211A1A',
+        'light-surface-variant': '#F6DDDC',
+        'light-on-surface-variant': '#544343',
+        'light-outline': '#867272',
+        'light-outline-variant': '#D9C1C1',
+        'light-inverse-surface': '#372E2E',
+        'light-inverse-on-surface': '#FDEDED',
+        'light-inverse-primary': '#FFB3B5',
+        'dark-primary': '#FFB3B5',
+        'dark-on-primary': '#591A21',
+        'dark-primary-container': '#5E1E24',
+        'dark-on-primary-container': '#FFDADA',
+        'dark-secondary': '#EDBABB',
+        'dark-on-secondary': '#482729',
+        'dark-secondary-container': '#643F40',
+        'dark-on-secondary-container': '#FFDADA',
+        'dark-tertiary': '#9CD2BB',
+        'dark-on-tertiary': '#003829',
+        'dark-tertiary-container': '#003C2C',
+        'dark-on-tertiary-container': '#B8EED7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#191212',
+        'dark-on-background': '#EEDFDF',
+        'dark-surface': '#191212',
+        'dark-surface-dim': '#191212',
+        'dark-surface-bright': '#403737',
+        'dark-surface-container-lowest': '#130C0D',
+        'dark-surface-container-low': '#211A1A',
+        'dark-surface-container': '#251E1E',
+        'dark-surface-container-high': '#302828',
+        'dark-surface-container-highest': '#3C3333',
+        'dark-on-surface': '#EEDFDF',
+        'dark-surface-variant': '#544343',
+        'dark-on-surface-variant': '#D9C1C1',
+        'dark-outline': '#A18C8C',
+        'dark-outline-variant': '#544343',
+        'dark-inverse-surface': '#EEDFDF',
+        'dark-inverse-on-surface': '#372E2E',
+        'dark-inverse-primary': '#93474C',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html[lang="bn"] body { font-family: "Instrument Sans", "Noto Sans Bengali", sans-serif; }
+    html[lang="bn"] .font-headline { font-family: "Red Hat Text", "Noto Sans Bengali", sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-4 h-16 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).showModal()" aria-label="Open menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-light-surface-container text-light-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+        <a href="#top" class="flex items-baseline gap-1.5">
+          <span class="font-headline text-title-md tracking-wider text-light-primary">AALOY</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant">আলোয়</span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <!-- Language Switcher -->
+        <div class="inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest p-0.5" role="group" aria-label="Language switcher">
+          <button id="m-lang-en" type="button" onclick="setLanguage(&#39;en&#39;)" class="px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm">EN</button>
+          <button id="m-lang-bn" type="button" onclick="setLanguage(&#39;bn&#39;)" class="px-2.5 py-1 rounded-full text-light-on-surface-variant font-body text-label-sm">বাংলা</button>
+        </div>
+
+        <!-- Cart Button -->
+        <button type="button" onclick="openCartDrawer()" aria-label="Open cart" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary">
+          <span class="material-symbols-outlined text-[19px]" aria-hidden="true">shopping_bag</span>
+          <span id="m-cart-badge" class="absolute -top-1 -right-1 min-w-5 h-5 px-1 rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-mono text-mono-sm tabular-nums flex items-center justify-center">2</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Mobile Hero -->
+      <section class="px-4 pt-4 pb-6">
+        <div class="rounded-xl overflow-hidden bg-light-primary-container text-light-on-primary-container flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsdRg8u4m8hdsSL3J0H6CvvRFGUdhvWCtKe5SDKZ11WfDcl7JcJ0vDyzaTO8JaZmDdjBFEOZ7aV1gMUbnwu4Ub_0VVmBOEet2XVtrMk7eGdI5K1yetKuoaObVqezOAqstg4Df-rg4tBx4X5rLcaz4i13bAxAzPPe6vrygJCMLYXzhyrDVMxbDB_aT4nSLuCSjWNcLwZ9wuoOH_QSxGDmRqNWM4HpOW8_lajHE4OcOQSsayiJspVw" alt="Handcrafted ceramic vases" class="w-full h-52 object-cover" data-stitch-original-src="481c0fce87d02ca1===../../images/hero_ceramics.jpg">
+          <div class="p-6 flex flex-col items-start gap-4">
+            <span data-i18n="heroEyebrow" class="font-body text-label-sm uppercase tracking-wider text-light-on-primary-container">Home &amp; Living</span>
+            <h1 data-i18n="heroTitle" class="font-headline text-display-lg-mobile text-light-on-primary-container text-balance">Objects That Create Atmosphere</h1>
+            <p data-i18n="heroSubtitle" class="font-body text-body-md text-light-on-primary-container text-pretty">Curated stoneware ceramics, botanical soy candles, and tactile linen pieces for calm spaces.</p>
+            <a href="#catalog" data-i18n="heroCta" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-light-surface-container-lowest text-light-primary font-body text-label-lg">Explore Collection</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile Search & Category Filter -->
+      <section class="px-4 pb-6 flex flex-col gap-4">
+        <form onsubmit="event.preventDefault()" role="search" class="flex items-center w-full rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 focus-within:border-light-primary">
+          <input id="m-search-input" type="search" oninput="renderProducts()" aria-label="Search products" placeholder="Search vases, candles..." class="flex-1 bg-transparent border-none focus:ring-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant p-0">
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">search</span>
+        </form>
+
+        <div class="flex items-center gap-2 overflow-x-auto pb-1">
+          <button type="button" data-cat="all" onclick="selectCategory(&#39;all&#39;)" class="m-cat-chip shrink-0 px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg" data-i18n="chipAll">All</button>
+          <button type="button" data-cat="ceramics" onclick="selectCategory(&#39;ceramics&#39;)" class="m-cat-chip shrink-0 px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg" data-i18n="chipCeramics">Ceramics</button>
+          <button type="button" data-cat="candles" onclick="selectCategory(&#39;candles&#39;)" class="m-cat-chip shrink-0 px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg" data-i18n="chipCandles">Candles</button>
+          <button type="button" data-cat="coffee" onclick="selectCategory(&#39;coffee&#39;)" class="m-cat-chip shrink-0 px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg" data-i18n="chipCoffee">Coffee</button>
+          <button type="button" data-cat="textiles" onclick="selectCategory(&#39;textiles&#39;)" class="m-cat-chip shrink-0 px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg" data-i18n="chipTextiles">Textiles</button>
+        </div>
+      </section>
+
+      <!-- Mobile Categories Strip -->
+      <section id="categories" class="px-4 pb-8">
+        <h2 data-i18n="catHeading" class="font-headline text-headline-lg-mobile text-light-on-surface mb-4">Shop by Category</h2>
+        <div class="grid grid-cols-2 gap-3">
+          <button type="button" onclick="selectCategory(&#39;ceramics&#39;)" class="text-left rounded-lg bg-light-surface-container p-3 flex flex-col gap-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCprbRludycV-5Pohl_WCFop1tlGsQCLfxw_-DvBzL3KNBDwsyMdQ_3d2CvntqHQI_QyBhEPCFGkjYdlXjbEWIHSVmQJUt8egh3BJLoMd9mDDFx2Q0wUD67wjsitszt9sCSbwmqM-pBNkQQByDYdGYAhDuEAg7KIiAGUSbCB2EBt2A-iZx-bLYY-F4p1WAmNQEeHvYHn4FwqFjzGuf7vi8bdCeRSZ-YQRquYWg7wtIbSJivwVQ" alt="Vases and Ceramics" class="w-full h-24 object-cover rounded-sm" data-stitch-original-src="949a4c0d9819a2ee===../../images/cat_ceramics.jpg">
+            <span data-i18n="cat1Name" class="font-body text-label-lg text-light-on-surface">Ceramics</span>
+          </button>
+          <button type="button" onclick="selectCategory(&#39;candles&#39;)" class="text-left rounded-lg bg-light-surface-container p-3 flex flex-col gap-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBcN15GOQzw6B-I0m61hv00cexgmhFlOBnAmRiygZ1tmTTwp8xK4EKi5cYjyXuSPK00OBAbcWNU4qw9DFz3HyvkDsyhxJrTwFj7Chh5qSGhhY_khLVzGHY_S5PigFiKaR-TXJ-0kzBL1b6oZvJg_rNRxjWYpPqystKT2UixZPwiISda-MPCD36R9MG3Tlx73eNsHnl19w8DXw_ucIcHFHAmqbRWlyuJQsiq6nxL6Bhvftx1w" alt="Candles and Scents" class="w-full h-24 object-cover rounded-sm" data-stitch-original-src="723d456dcfa9624e===../../images/cat_candles.jpg">
+            <span data-i18n="cat2Name" class="font-body text-label-lg text-light-on-surface">Candles</span>
+          </button>
+          <button type="button" onclick="selectCategory(&#39;coffee&#39;)" class="text-left rounded-lg bg-light-surface-container p-3 flex flex-col gap-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBfjnezL6czUW3MmtTo_XQIjHGFZG9qouP7vkpt2pg2_3ZAf8YSVHutoDtH1TgOxlPu56nQs5FQwi-1-QoKFpWUr-GD0_QFftM7kQuufIyjowjOIpczIp92lnHpV5Se9MgChWdBYaArzqOXAlJEnmjM5CJVZaCDQYU_CwzPOKBzRO0wb_FCAIWpO2QX1iD3ZsCGTkptRtJSQXz8n7MmZfwpcGJPzGphBs2_IwPtZ9HIRdZ-" alt="Coffee and Tea" class="w-full h-24 object-cover rounded-sm" data-stitch-original-src="64b9697e1b51132e===../../images/cat_coffee.jpg">
+            <span data-i18n="cat3Name" class="font-body text-label-lg text-light-on-surface">Coffee &amp; Tea</span>
+          </button>
+          <button type="button" onclick="selectCategory(&#39;textiles&#39;)" class="text-left rounded-lg bg-light-surface-container p-3 flex flex-col gap-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2MNU-rRnc4-59fqT0Vmr2U_Jn3HJRevFjEXDWqf4yfNS2lC8U-6wQrbQmXQTp8UNq2k6WoMdIgjSGfTYy2q3oeSkYLxlmnCTAGgHl6m77KCwsSoVxLWpAd7j3V5zj_VXHr9rcKa3q5zehEhLhCRumbtcyhuKvdqq0TC5JFdzqTv7HpYGPeXyE5ReKZUrY4ZOn3vZxPp1G8oxUrxB8VLSRq2se0rx538JABjxzDTs4p_-Bk9rY" alt="Soft Textiles" class="w-full h-24 object-cover rounded-sm" data-stitch-original-src="c382148fa556666c===../../images/cat_textiles.jpg">
+            <span data-i18n="cat4Name" class="font-body text-label-lg text-light-on-surface">Textiles</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Mobile Product Catalog -->
+      <section id="catalog" class="px-4 pb-12">
+        <div class="flex items-center justify-between mb-4">
+          <h2 data-i18n="catalogHeading" class="font-headline text-headline-lg-mobile text-light-on-surface">Featured</h2>
+          <select id="m-sort-select" onchange="renderProducts()" aria-label="Sort products" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-label-sm text-light-on-surface focus:ring-0">
+            <option value="featured" data-i18n="sortFeatured">Featured</option>
+            <option value="low" data-i18n="sortLow">Low to High</option>
+            <option value="high" data-i18n="sortHigh">High to Low</option>
+          </select>
+        </div>
+
+        <div id="m-product-grid" class="grid grid-cols-1 gap-4"></div>
+
+        <div id="m-empty-state" hidden class="rounded-lg border border-light-outline-variant bg-light-surface-container-low p-8 text-center flex flex-col items-center gap-2">
+          <span class="material-symbols-outlined text-[32px] text-light-on-surface-variant" aria-hidden="true">search_off</span>
+          <p data-i18n="emptyTitle" class="font-headline text-title-md text-light-on-surface">No products found</p>
+          <button type="button" onclick="resetFilters()" data-i18n="emptyBtn" class="mt-1 px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm">Reset Filters</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface px-4 py-8 flex flex-col gap-3">
+      <span class="font-headline text-title-md">AALOY — আলোয়</span>
+      <p data-i18n="footerDesc" class="font-body text-body-md opacity-80">Modern homeware and artisanal living objects designed in Dhaka.</p>
+      <span class="font-mono text-mono-sm opacity-80">hello@aaloy.store · +880 1711-000412</span>
+    </footer>
+  </div>
+
+  <!-- Mobile Left Navigation Drawer -->
+  <dialog id="mobile-nav-drawer" class="m-0 h-full max-h-none w-72 bg-light-surface-container-lowest text-light-on-surface border-r border-light-outline-variant p-6 backdrop:bg-light-on-surface/50">
+    <div class="flex items-center justify-between pb-4 border-b border-light-outline-variant">
+      <span class="font-headline text-title-lg text-light-primary">AALOY</span>
+      <button type="button" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" aria-label="Close menu" class="w-9 h-9 rounded-full hover:bg-light-surface-container flex items-center justify-center">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-4 pt-6">
+      <a href="#top" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" data-i18n="navHome" class="font-body text-title-md text-light-on-surface">Home</a>
+      <a href="#categories" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" data-i18n="navCategories" class="font-body text-title-md text-light-on-surface">Categories</a>
+      <a href="#catalog" onclick="document.getElementById(&#39;mobile-nav-drawer&#39;).close()" data-i18n="navShop" class="font-body text-title-md text-light-on-surface">Shop</a>
+    </nav>
+  </dialog>
+
+  <!-- Mobile Product Detail Modal -->
+  <dialog id="m-product-modal" class="rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 w-[92%] max-w-sm backdrop:bg-light-on-surface/50">
+    <div id="m-product-modal-content" class="flex flex-col"></div>
+  </dialog>
+
+  <!-- Mobile Cart & Online Order Drawer -->
+  <dialog id="m-cart-drawer" class="m-0 ml-auto h-full max-h-none w-full max-w-sm bg-light-surface-container-lowest text-light-on-surface p-0 backdrop:bg-light-on-surface/50">
+    <div class="min-h-screen flex flex-col">
+      <header class="px-4 py-4 border-b border-light-outline-variant flex items-center justify-between">
+        <h2 data-i18n="drawerTitle" class="font-headline text-title-md text-light-on-surface">Your Cart &amp; Order</h2>
+        <button type="button" onclick="document.getElementById(&#39;m-cart-drawer&#39;).close()" aria-label="Close cart" class="w-9 h-9 rounded-full hover:bg-light-surface-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="flex-1 p-4 flex flex-col gap-4 overflow-y-auto">
+        <div id="m-cart-items" class="flex flex-col gap-3"></div>
+        <form id="m-checkout-form" onsubmit="placeOrder(event)" class="pt-4 border-t border-light-outline-variant flex flex-col gap-3">
+          <div class="flex justify-between font-body text-title-md">
+            <span data-i18n="totalLabel">Total</span>
+            <span id="m-cart-total" class="tabular-nums text-light-primary">৳ 80</span>
+          </div>
+          <input id="m-cust-name" type="text" required placeholder="Full Name" class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md">
+          <input id="m-cust-phone" type="tel" required placeholder="Phone (017...)" class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md">
+          <textarea id="m-cust-address" rows="2" required placeholder="Delivery Address" class="rounded-md border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-md"></textarea>
+          <button type="submit" data-i18n="placeOrderBtn" class="w-full py-3 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">Place Order</button>
+        </form>
+        <div id="m-order-success" hidden class="rounded-lg bg-light-tertiary-container text-light-on-tertiary-container p-5 text-center flex flex-col items-center gap-2">
+          <span class="material-symbols-outlined text-[32px]" aria-hidden="true">check_circle</span>
+          <h3 data-i18n="orderSuccessTitle" class="font-headline text-title-md">Order Confirmed!</h3>
+          <p id="m-order-msg" class="font-body text-body-md"></p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script data-stitch-original-script="23d811d1f830c184===../../images/prod_vase_sculpted.jpg|||038eb4618e034af8===../../images/prod_candle_amber.jpg|||d7b6b00ca8aa96f3===../../images/prod_diffuser_reed.jpg|||2da49ded407a8781===../../images/prod_coffee_set.jpg|||a1bc51ada095ec54===../../images/prod_linen_throw.jpg|||a8c530c1924b99d9===../../images/prod_burgundy_bowl.jpg">
+    let currentLang = 'en';
+    let currentCategory = 'all';
+
+    const products = [
+      { id: 'p1', category: 'ceramics', price: 1850, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBBxGaco3bMPPrMr-jm7cqJkxaYpmFmE56a7Vwhf3fIzME3VdTbxDBzbzYioJzfwG6r2tzGU8Iq9tFni_XzN88uAJFVTOdybSvhHXkgfDZnoXi2XwiyjnnJihWn45ZtLtBdxej8eblLNMK3_J4nO0QE1zVUajTDagKd6nSu6gD5mh7QOq9q44PanmLVpFtCon0-PpOyPykUoxdSzA6gMvq_bs10wFO0l_1EGuNa-knAEtJ-k1XfeLsE3IZODw',
+        en: { name: 'Sculpted Matte Vase', cat: 'Ceramics', short: 'Hand-thrown cream stoneware vessel.', details: 'High-fired stoneware clay with watertight matte mineral glaze. 24 cm tall.' },
+        bn: { name: 'স্কাল্পটেড ম্যাট ফুলদানি', cat: 'সিরামিক', short: 'হাতে তৈরি ক্রিম স্টোনওয়্যার ফুলদানি।', details: 'উচ্চ তাপমাত্রায় পোড়ানো স্টোনওয়্যার ক্লে। উচ্চতা ২৪ সেমি।' }
+      },
+      { id: 'p2', category: 'candles', price: 1250, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDtYIxgQnoA50Uf4ABgoT1b-PTKeEK1RFkKB33SpTZy8TKeA9Ve1nBxV9xJdS-eWYQ4UScfxvFuphk75at6pfTo49a_SMFkkfSOStAgDXdC9bBdiyeGX7eCOpjpaQh7lWajBb0ZUStNutpyxZrHRaaM5BLM-p4nTdY5yqwHRfunrsprwfHn53datyDnkrvVO_T4qrAxXzJxfwNkOh0S_VpKSbrlAOdYxyH3EIrkuZeJLBma0xlvYh5tU3mC',
+        en: { name: 'Amber Cedarwood Candle', cat: 'Candles', short: 'Soy wax with cedarwood & cardamom.', details: '100% natural soy wax in amber glass jar. 45-hour burn time.' },
+        bn: { name: 'অ্যাম্বার সিডারউড ক্যান্ডেল', cat: 'মোমবাতি', short: 'সিডারউড ও এলাচের উষ্ণ সুবাস।', details: '১০০% প্রাকৃতিক সয়া ওয়াক্স। ৪৫ ঘণ্টা জ্বলে।' }
+      },
+      { id: 'p3', category: 'candles', price: 1490, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAr9azpAAeBNrNlIWtXV7X250X9lgzGa9kzeZWyGhDajgPoW6GJiTKsIK-6FcJ6t5rjnRiyT7DlQd-CQapMiwmXGIg31fMgZ4esdcxQQ79zFC6pH-gi98FVtB8UBOjm4PuxD4MYgXWDwoFpc20A8lZStoR43v4ma9396VgjNT0ED-gwnf745fpzg7paqd6ZREo5tPUwt9drh4RwYt7YRj0zy_yL5b16JHvpUVad6qe8BDkjJDjWIpP4xS04AA',
+        en: { name: 'Ceramic Reed Diffuser', cat: 'Candles', short: 'White tea & bergamot fragrance.', details: 'Matte ceramic vessel with 150 ml oil and 6 rattan reeds.' },
+        bn: { name: 'সিরামিক রিড ডিফিউজার', cat: 'মোমবাতি', short: 'হোয়াইট টি ও বার্গামট সুবাস।', details: '১৫০ মিলি তেল ও ৬টি র্যাটান কাঠিসহ ম্যাট পাত্র।' }
+      },
+      { id: 'p4', category: 'coffee', price: 2450, img: 'https://lh3.googleusercontent.com/aida/ALJJyrClS8lujxybuPSsXi9YK83BGxO9goW_B9ePKO_wEbOYSP_W3BWLaBPMPicbNnxvHVXBfcd8I7WIy491qotW1F_8Fdr3WnLVKBiLhvXdzNH9xVUoQjgia_WcbfOZSjYFRTzvDgMk-cBnZ9Xm-oj9H244pU4eczsm4iK21jG2BUugjrWSsPJMh_P1NXJYDsVglAMhkYb1xkECucBdx5tBuiPXxpS6au760MlEWNK6Bi8Fy20D3CYtCuQdOw',
+        en: { name: 'Charcoal Pour-Over Set', cat: 'Coffee & Tea', short: 'Matte charcoal dripper and mug.', details: 'Artisanal two-piece coffee server and cup for slow brews.' },
+        bn: { name: 'চারকোল পোর-ওভার সেট', cat: 'কফি ও চা', short: 'ম্যাট চারকোল ড্রিপার ও মগ।', details: 'হাতে তৈরি সিরামিক কফি সার্ভার ও মগ।' }
+      },
+      { id: 'p5', category: 'textiles', price: 2800, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDuBv1elOO3b1pLCqX_sfz8hvkm8c5dX5LL_qBu1eDEdwfLISFkiKe07zvrmDyv16GJQev6APv8VyNQVFE4yTHBFUx14BF27ESxanGRBQWeDyBACXGiKZyUq8SN4RHO-Dx0AOm4pnCS2m80ccK5ePkg8mJlwAq9Afn2vaT6tDR05pnrYjumvzou31iC65VGUAoN-CogJY0fedYiiKzgRDazKkHYDQq5csQzigb5Y8zPje7HR5p_LX6qoQ',
+        en: { name: 'Oatmeal Linen Throw', cat: 'Textiles', short: 'Stone-washed pure flax linen.', details: 'Breathable 100% linen throw, 140 × 200 cm.' },
+        bn: { name: 'ওটমিল লিনেন থ্রো', cat: 'টেক্সটাইল', short: 'খাঁটি স্টোন-ওয়াশড লিনেন।', details: '১০০% প্রাকৃতিক লিনেন, ১৪০ × ২০০ সেমি।' }
+      },
+      { id: 'p6', category: 'ceramics', price: 1950, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBQEMBa8v-QYyf9TEUMmBIKbk-dxqx4YShgfTLcQNlkYA9VnzGo6TWqkPv0t_ak-xF5ltRt2zLl_qJXiK9mlIEg-VRAo7FeXuBBUiNXVo48GZCekdrQC6OYWQStledh9dhU90aY0yhpw2-Gk5E9d9pu61yA63VvqNdtUT9oiu7e2noGUUnfKUmQsMZeOPPBudbz6lawbGA7DIGcxrSfRnkPIRsyg8sZrQnzvt4Ee9eUC2c7sD7nP-ZXSlEyYQ',
+        en: { name: 'Burgundy Pedestal Bowl', cat: 'Ceramics', short: 'Deep burgundy glazed centerpiece.', details: 'Food-safe oxblood glaze, 26 cm diameter.' },
+        bn: { name: 'বারগান্ডি পেডেস্টাল বোল', cat: 'সিরামিক', short: 'গাঢ় বারগান্ডি গ্লেজড বাটি।', details: 'ফুড-সেফ গ্লেজ, ২৬ সেমি ব্যাস।' }
+      }
+    ];
+
+    const i18n = {
+      en: {
+        navHome: 'Home', navCategories: 'Categories', navShop: 'Shop',
+        heroEyebrow: 'Home & Living', heroTitle: 'Objects That Create Atmosphere',
+        heroSubtitle: 'Curated stoneware ceramics, botanical soy candles, and tactile linen pieces for calm spaces.',
+        heroCta: 'Explore Collection', catHeading: 'Shop by Category',
+        cat1Name: 'Ceramics', cat2Name: 'Candles', cat3Name: 'Coffee & Tea', cat4Name: 'Textiles',
+        catalogHeading: 'Featured', sortFeatured: 'Featured', sortLow: 'Low to High', sortHigh: 'High to Low',
+        chipAll: 'All', chipCeramics: 'Ceramics', chipCandles: 'Candles', chipCoffee: 'Coffee', chipTextiles: 'Textiles',
+        addToCart: 'Add to Cart', detailsBtn: 'Details',
+        emptyTitle: 'No products found', emptyBtn: 'Reset Filters',
+        footerDesc: 'Modern homeware and artisanal living objects designed in Dhaka.',
+        drawerTitle: 'Your Cart & Order', totalLabel: 'Total', placeOrderBtn: 'Place Order', orderSuccessTitle: 'Order Confirmed!',
+        searchPh: 'Search vases, candles...', namePh: 'Full Name', phonePh: 'Phone (017...)', addrPh: 'Delivery Address'
+      },
+      bn: {
+        navHome: 'হোম', navCategories: 'ক্যাটাগরি', navShop: 'শপ',
+        heroEyebrow: 'হোম ও লাইফস্টাইল', heroTitle: 'ঘরের আবহে নান্দনিকতার ছোঁয়া',
+        heroSubtitle: 'হাতে তৈরি সিরামিক, সুগন্ধি মোমবাতি এবং খাঁটি লিনেনের আধুনিক হোম ডেকোর।',
+        heroCta: 'কালেকশন দেখুন', catHeading: 'ক্যাটাগরি অনুযায়ী কিনুন',
+        cat1Name: 'সিরামিক', cat2Name: 'মোমবাতি', cat3Name: 'কফি ও চা', cat4Name: 'টেক্সটাইল',
+        catalogHeading: 'কালেকশন', sortFeatured: 'জনপ্রিয়', sortLow: 'কম দাম', sortHigh: 'বেশি দাম',
+        chipAll: 'সব', chipCeramics: 'সিরামিক', chipCandles: 'মোমবাতি', chipCoffee: 'কফি', chipTextiles: 'টেক্সটাইল',
+        addToCart: 'কার্টে যোগ', detailsBtn: 'বিস্তারিত',
+        emptyTitle: 'কোনো পণ্য পাওয়া যায়নি', emptyBtn: 'রিসেট করুন',
+        footerDesc: 'ঢাকায় ডিজাইনকৃত আধুনিক হোমওয়্যার ও নান্দনিক পণ্য।',
+        drawerTitle: 'কার্ট ও অনলাইন অর্ডার', totalLabel: 'সর্বমোট', placeOrderBtn: 'অর্ডার কনফার্ম করুন', orderSuccessTitle: 'অর্ডার সফল হয়েছে!',
+        searchPh: 'ফুলদানি, মোমবাতি খুঁজুন...', namePh: 'আপনার নাম', phonePh: 'মোবাইল নম্বর', addrPh: 'ডেলিভারি ঠিকানা'
+      }
+    };
+
+    let cart = [{ id: 'p1', qty: 1 }, { id: 'p2', qty: 1 }];
+    const formatPrice = (n) => '৳ ' + n.toLocaleString('en-US');
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.getElementById('m-lang-en').className = lang === 'en' ? 'px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm' : 'px-2.5 py-1 rounded-full text-light-on-surface-variant font-body text-label-sm';
+      document.getElementById('m-lang-bn').className = lang === 'bn' ? 'px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm' : 'px-2.5 py-1 rounded-full text-light-on-surface-variant font-body text-label-sm';
+      const dict = i18n[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (dict[k]) el.textContent = dict[k];
+      });
+      document.getElementById('m-search-input').placeholder = dict.searchPh;
+      document.getElementById('m-cust-name').placeholder = dict.namePh;
+      document.getElementById('m-cust-phone').placeholder = dict.phonePh;
+      document.getElementById('m-cust-address').placeholder = dict.addrPh;
+      renderProducts();
+      renderCart();
+    }
+
+    function selectCategory(cat) {
+      currentCategory = cat;
+      document.querySelectorAll('.m-cat-chip').forEach(btn => {
+        const active = btn.getAttribute('data-cat') === cat;
+        btn.className = active
+          ? 'm-cat-chip shrink-0 px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg'
+          : 'm-cat-chip shrink-0 px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg';
+      });
+      renderProducts();
+    }
+
+    function resetFilters() {
+      document.getElementById('m-search-input').value = '';
+      selectCategory('all');
+    }
+
+    function renderProducts() {
+      const q = document.getElementById('m-search-input').value.trim().toLowerCase();
+      const sort = document.getElementById('m-sort-select').value;
+      const dict = i18n[currentLang];
+      let list = products.filter(p => {
+        if (currentCategory !== 'all' && p.category !== currentCategory) return false;
+        if (q && !(p.en.name + p.bn.name + p.category).toLowerCase().includes(q)) return false;
+        return true;
+      });
+      if (sort === 'low') list.sort((a, b) => a.price - b.price);
+      if (sort === 'high') list.sort((a, b) => b.price - a.price);
+
+      const grid = document.getElementById('m-product-grid');
+      const empty = document.getElementById('m-empty-state');
+      if (list.length === 0) { grid.innerHTML = ''; empty.hidden = false; return; }
+      empty.hidden = true;
+
+      grid.innerHTML = list.map(p => {
+        const t = p[currentLang];
+        return `
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-3 flex flex-col gap-3">
+            <img src="${p.img}" alt="${t.name}" class="w-full h-56 object-cover rounded-md">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <span class="font-body text-label-sm text-light-on-surface-variant">${t.cat}</span>
+                <h3 class="font-body text-title-md text-light-on-surface">${t.name}</h3>
+              </div>
+              <span class="font-body text-title-md text-light-primary tabular-nums shrink-0">${formatPrice(p.price)}</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">${t.short}</p>
+            <div class="flex items-center gap-2 pt-2 border-t border-light-outline-variant">
+              <button type="button" onclick="openProductModal('${p.id}')" class="px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg">${dict.detailsBtn}</button>
+              <button type="button" onclick="addToCart('${p.id}')" class="flex-1 py-2 px-4 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">${dict.addToCart}</button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openProductModal(id) {
+      const p = products.find(x => x.id === id);
+      if (!p) return;
+      const t = p[currentLang];
+      const dict = i18n[currentLang];
+      document.getElementById('m-product-modal-content').innerHTML = `
+        <img src="${p.img}" alt="${t.name}" class="w-full h-56 object-cover">
+        <div class="p-5 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-label-sm text-light-on-surface-variant">${t.cat}</span>
+            <button type="button" onclick="document.getElementById('m-product-modal').close()" aria-label="Close" class="w-8 h-8 rounded-full hover:bg-light-surface-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <h3 class="font-headline text-title-lg text-light-on-surface">${t.name}</h3>
+          <p class="font-body text-title-md text-light-primary tabular-nums">${formatPrice(p.price)}</p>
+          <p class="font-body text-body-md text-light-on-surface-variant">${t.details}</p>
+          <button type="button" onclick="addToCart('${p.id}'); document.getElementById('m-product-modal').close(); openCartDrawer();" class="mt-2 w-full py-2.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">${dict.addToCart}</button>
+        </div>
+      `;
+      document.getElementById('m-product-modal').showModal();
+    }
+
+    function addToCart(id) {
+      const item = cart.find(c => c.id === id);
+      if (item) item.qty += 1;
+      else cart.push({ id, qty: 1 });
+      renderCart();
+      openCartDrawer();
+    }
+
+    function updateQty(id, delta) {
+      const item = cart.find(c => c.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) cart = cart.filter(c => c.id !== id);
+      renderCart();
+    }
+
+    function renderCart() {
+      document.getElementById('m-cart-badge').textContent = cart.reduce((s, c) => s + c.qty, 0);
+      let sub = 0;
+      document.getElementById('m-cart-items').innerHTML = cart.map(c => {
+        const p = products.find(x => x.id === c.id);
+        if (!p) return '';
+        sub += p.price * c.qty;
+        const t = p[currentLang];
+        return `
+          <div class="flex items-center gap-3 p-2.5 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+            <img src="${p.img}" alt="${t.name}" class="w-12 h-12 rounded-sm object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <p class="font-body text-label-lg text-light-on-surface truncate">${t.name}</p>
+              <p class="font-mono text-mono-sm text-light-primary tabular-nums">${formatPrice(p.price)}</p>
+            </div>
+            <div class="flex items-center gap-1">
+              <button type="button" onclick="updateQty('${c.id}', -1)" class="w-6 h-6 rounded-full border border-light-outline-variant">-</button>
+              <span class="font-mono text-mono-sm w-4 text-center">${c.qty}</span>
+              <button type="button" onclick="updateQty('${c.id}', 1)" class="w-6 h-6 rounded-full border border-light-outline-variant">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+      document.getElementById('m-cart-total').textContent = formatPrice(cart.length ? sub + 80 : 0);
+    }
+
+    function openCartDrawer() {
+      document.getElementById('m-cart-drawer').showModal();
+    }
+
+    function placeOrder(e) {
+      e.preventDefault();
+      if (!cart.length) return;
+      const name = document.getElementById('m-cust-name').value.trim();
+      document.getElementById('m-checkout-form').hidden = true;
+      document.getElementById('m-order-msg').textContent = currentLang === 'en' ? `Thank you, ${name}! Order confirmed.` : `ধন্যবাদ, ${name}! অর্ডার কনফার্ম হয়েছে।`;
+      document.getElementById('m-order-success').hidden = false;
+      cart = [];
+      renderCart();
+    }
+
+    renderProducts();
+    renderCart();
+  </script>
+
+
+</body></html>

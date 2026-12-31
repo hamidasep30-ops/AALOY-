@@ -1,0 +1,6 @@
+{
+  "name": "AALOY — Modern Home & Lifestyle Store",
+  "description": "Bilingual homeware and artisanal living objects storefront designed in Dhaka with category filtering, search, product details, and online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
